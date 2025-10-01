@@ -25,7 +25,7 @@ export default function StakingDashboard() {
     { publicKey: 'CuieVDEDtLo7FypA9SbLM9saXFdb1dsshEkyErMqkRQq', stakingAmount: 165000000 },
     { publicKey: 'BQcdHdAQW1hczDbBi9hiegXAR7A98Q73NCTxY3hVt7', stakingAmount: 140000000 },
     { publicKey: 'Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB', stakingAmount: 125000000 },
-    { publicKey: '11111111111111111111111111111112', stakingAmount: 95000000 },
+    { publicKey: 'testaddress111111111111111111111111111112', stakingAmount: 95000000 },
     { publicKey: 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA', stakingAmount: 85000000 },
     { publicKey: 'SysvarC1ock11111111111111111111111111111111', stakingAmount: 72000000 },
     { publicKey: 'SysvarRent111111111111111111111111111111111', stakingAmount: 68000000 },
